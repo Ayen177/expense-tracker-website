@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* General Styles */
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.login-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 900px;
+    height: 600px;
+    background-color: #fcfcfc;
+    padding: 30px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.login-header header {
+    color: #054a61;
+    font-size: 35px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.input-box .input-field {
+    width: 100%;
+    padding: 0 25px;
+    height: 60px;
+    border-radius: 30px;
+    border: 1px solid #b8b1b1;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    box-shadow: #138496 0px 0px 10px 0px;
+    outline: none;
+    transition: 0s.3s;
+}
+
+.placeholder {
+    font-weight: 500;
+    top: 50%;
+    color: #633138;
+    font-size: 17px;
+}
+
+.input-field:focus {
+    width: 105%;
+}
+
+.forgot{
+   display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+   
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    color: #212d56;
+    align-items: center;
+}
+
+#check{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #f70808;
+}
+
+section a {
+    color: #2e1c94fd;
+}
+
+.input-submit {
+    position: relative;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    background-color: #131314;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.input-submit label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    transition: 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+    background-color: #0d0d0d;
+    transform: scale(1.05,1);
+}
+
+.sign-up-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.sign-up-link a {
+    color: #2e1c94fd;
+    font-weight: 800;
+    text-decoration: none;
+}
